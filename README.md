@@ -66,12 +66,6 @@ Contributions are welcome!
 Fork the repository and submit a pull request for new features or improvements.
 
 
-🧑‍💻 Author
-
-Varun Reddy
-📧 varunreddy8743@gmail.com
-
-
 📄 License
 
 This project is licensed under the MIT License – free to use and modify.
